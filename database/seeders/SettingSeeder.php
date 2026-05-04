@@ -13,7 +13,7 @@ class SettingSeeder extends Seeder
             // General
             ['key' => 'shop_name', 'value' => 'Coffee Shop', 'group' => 'general'],
             ['key' => 'shop_tagline', 'value' => 'Secangkir Kebahagiaan', 'group' => 'general'],
-            ['key' => 'shop_description', 'value' => 'Coffee shop terbaik di kota kami dengan biji kopi pilihan.', 'group' => 'general'],
+            ['key' => 'shop_description', 'value' => 'Coffeeshop Kaki Lima, Kualitas Bintang Lima.', 'group' => 'general'],
             ['key' => 'shop_address', 'value' => 'Jl. Kopi No. 1, Jakarta', 'group' => 'general'],
             ['key' => 'shop_phone', 'value' => '08123456789', 'group' => 'general'],
             ['key' => 'shop_email', 'value' => 'hello@coffeeshop.com', 'group' => 'general'],
